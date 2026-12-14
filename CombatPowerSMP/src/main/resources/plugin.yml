@@ -1,0 +1,23 @@
+name: CombatPowerSMP
+version: 1.0.0
+main: com.powersmp.CombatPowerSMP
+api-version: '1.21'
+author: Custom
+description: Eight-power combat SMP with unique ownership and roulette
+commands:
+  spin:
+    description: Roll three available powers and choose one
+  mypower:
+    description: View your current power
+  tradepower:
+    description: Request a power trade
+    usage: /tradepower <player>
+  accepttrade:
+    description: Accept a power trade
+  rejecttrade:
+    description: Reject a power trade
+  ultimate:
+    description: Activate your ultimate (temporary trigger until a client keybind mod is added)
+permissions:
+  combatpowers.admin:
+    default: op
